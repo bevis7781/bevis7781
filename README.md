@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm GuangYing 👋
 
-<!--
-**bevis7781/bevis7781** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI workflow tools around problems I actually hit.
 
-Here are some ideas to get you started:
+## Project Source Publisher
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Keep Google Drive-backed ChatGPT Project Sources up to date from revised Markdown.
+
+- GitHub: https://github.com/bevis7781/project-source-publisher
+- Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/dbfmihaihfmfiponpjobkfjljnkpedac
+
+## Also building
+
+- [CodexQuotaSafe](https://github.com/bevis7781/CodexQuotaSafe)
+- [AI-Wanyun](https://github.com/bevis7781/AI-Wanyun)
