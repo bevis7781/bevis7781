@@ -2,7 +2,9 @@
 
 # Hi, I'm Bevis (光影) 👋
 
-**`@bevis7781`** · Local-first AI desktop tools, zero-injection agent plugins & security-bounded workflows on Windows.
+**`@bevis7781`** · 🌐 **[bevis7781.com](https://bevis7781.com)**
+
+**Local-first AI desktop tools, zero-injection agent plugins & security-bounded workflows on Windows.**
 
 *I build practical tools around real daily AI workflows — prioritizing official APIs, explicit privacy boundaries, and calm visual craft.*
 
