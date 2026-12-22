@@ -18,19 +18,19 @@
   <tr>
     <td width="52%" valign="top">
       <a href="https://github.com/bevis7781/antigravity-pet-theme">
-        <img src="https://raw.githubusercontent.com/bevis7781/antigravity-pet-theme/main/docs/images/companion-demo.gif" alt="Mist Lake Antigravity Pet and Theme" width="100%" />
+        <img src="https://raw.githubusercontent.com/bevis7781/antigravity-pet-theme/main/docs/images/gemini-chan-demo.gif" alt="Mist Lake and Gemini-chan Antigravity Pet and Themes" width="100%" />
       </a>
     </td>
     <td width="48%" valign="top">
-      <h3><a href="https://github.com/bevis7781/antigravity-pet-theme">🐦 Mist Lake · Antigravity Pet & Theme</a></h3>
-      <p><b>Zero-injection 60fps watercolor composer companion + Light/Dark WCAG AA themes for Google Antigravity.</b></p>
+      <h3><a href="https://github.com/bevis7781/antigravity-pet-theme">✨ Mist Lake &amp; Gemini-chan · Antigravity Pet &amp; Themes</a></h3>
+      <p><b>Zero-injection 60fps switchable composer pets + 2 dual-mode WCAG AA themes for Google Antigravity.</b></p>
       <ul>
-        <li>Daytime Forest Titmouse & Nighttime Moonlit Owl react live to Agent turns</li>
+        <li>Switch freely (or auto-follow theme) between <b>Chibi Gemini-chan</b> (60fps run/walk/sit-daydream) &amp; <b>Mist Lake watercolor birds</b></li>
         <li>Official plugin primitives only (Themes, Hooks, Sidecar, MCP App) — <b>zero CDP, zero <code>app.asar</code> patching, zero text reading</b></li>
-        <li>Self-contained Windows full release & macOS/Linux theme pack</li>
+        <li>Self-healing <code>D3DImage</code> Windows full release &amp; macOS/Linux theme pack</li>
       </ul>
       <p>
-        <a href="https://github.com/bevis7781/antigravity-pet-theme/releases/latest"><b>Download Release</b></a> ·
+        <a href="https://github.com/bevis7781/antigravity-pet-theme/releases/latest"><b>Download v1.1.0</b></a> ·
         <a href="https://github.com/bevis7781/antigravity-pet-theme"><b>Repository →</b></a>
       </p>
     </td>
