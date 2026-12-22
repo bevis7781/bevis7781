@@ -37,6 +37,26 @@
   </tr>
   <tr>
     <td width="52%" valign="top">
+      <a href="https://github.com/bevis7781/dev-starmap">
+        <img src="https://raw.githubusercontent.com/bevis7781/dev-starmap/main/docs/assets/sky-dark.png" alt="DevStarmap — Windows developer workspace starmap and instant launcher" width="100%" />
+      </a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/bevis7781/dev-starmap">✨ DevStarmap · The Observatory</a></h3>
+      <p><b>Local-first Windows developer workspace starmap &amp; instant Command Palette launcher (.NET 10 WPF + SkiaSharp GPU).</b></p>
+      <ul>
+        <li>Auto-discovers Git &amp; project folders into 3 activity orbits with restrained dirty/unpushed alerts</li>
+        <li>Sub-second <code>Ctrl+K</code> launcher for VS Code, Cursor, Antigravity, Windsurf, Zed, JetBrains &amp; Terminal</li>
+        <li>Strictly read-only Git inspection — <b>zero Electron, zero telemetry, single local SQLite DB</b></li>
+      </ul>
+      <p>
+        <a href="https://github.com/bevis7781/dev-starmap/releases/latest"><b>Download Release</b></a> ·
+        <a href="https://github.com/bevis7781/dev-starmap"><b>Repository →</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%" valign="top">
       <a href="https://github.com/bevis7781/AI-Wanyun">
         <img src="https://raw.githubusercontent.com/bevis7781/AI-Wanyun/main/docs/assets/readme/hero.png" alt="AI-Wanyun Local AI Companion" width="100%" />
       </a>
