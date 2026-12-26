@@ -25,12 +25,12 @@
       <h3><a href="https://github.com/bevis7781/antigravity-pet-theme">✨ Mist Lake &amp; Gemini-chan · Antigravity Pet &amp; Themes</a></h3>
       <p><b>Zero-injection 60fps switchable composer pets + 2 dual-mode WCAG AA themes for Google Antigravity.</b></p>
       <ul>
-        <li>Switch freely (or auto-follow theme) between <b>Chibi Gemini-chan</b> (60fps run/walk/sit-daydream) &amp; <b>Mist Lake watercolor birds</b></li>
-        <li>Official plugin primitives only (Themes, Hooks, Sidecar, MCP App) — <b>zero CDP, zero <code>app.asar</code> patching, zero text reading</b></li>
+        <li>Switch freely (or auto-follow theme) between <b>Chibi Gemini-chan</b> (<b>48fps transparent WebM</b> sit/walk/run/think) &amp; <b>Mist Lake watercolor birds</b></li>
+        <li>Adaptive multi-line composer perch via read-only UIA 3.0 &amp; official Hooks/Sidecar/MCP App — <b>zero CDP, zero <code>app.asar</code> patching, zero text reading</b></li>
         <li>Self-healing <code>D3DImage</code> Windows full release &amp; macOS/Linux theme pack</li>
       </ul>
       <p>
-        <a href="https://github.com/bevis7781/antigravity-pet-theme/releases/latest"><b>Download v1.1.0</b></a> ·
+        <a href="https://github.com/bevis7781/antigravity-pet-theme/releases/latest"><b>Download v1.2.0</b></a> ·
         <a href="https://github.com/bevis7781/antigravity-pet-theme"><b>Repository →</b></a>
       </p>
     </td>
